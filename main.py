@@ -1,0 +1,5 @@
+print("Hello")
+print ("what is your name? My name is Caroline.")
+print ("how old are you? ")
+print ("I am in my forties and I am learning python code and AI.")
+print ("so good to hear. Never too old to learn. I am interested in AI too.")
